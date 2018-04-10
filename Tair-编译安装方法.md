@@ -17,6 +17,6 @@ sudo yum install -y openssl-devel libcurl-devel
 make -j && make install
 ```
 
-# 补充
+### 补充
 1. yum install gcc
 2. yum list gcc-c++      yum install gcc-c++.x86_64
