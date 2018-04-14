@@ -18,6 +18,4 @@ make -j && make install
 ```
 
 ### 补充(编译之前执行）
-1. yum install gcc
-2. yum list gcc-c++      yum install gcc-c++.x86_64
-3. yum install libtool.x86_64
+1. yum install gcc gcc-c++ libtool
